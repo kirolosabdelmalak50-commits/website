@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Design Portfolio</title>
+
+  <link href="ClashDisplay_Complete/Fonts/OTF/ClashDisplay-Bold.otf" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'ClashDisplaySemiBold';
+    }
+
+/* Tilts image back 30 degrees along the X-axis */
+
+
+
+
+    @font-face {
+  font-family: 'ClashDisplay';
+  src: url('ClashDisplay_Complete/Fonts/OTF/ClashDisplay-Regular.otf') format('opentype');
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplaySemiBold';
+  src: url('ClashDisplay_Complete/Fonts/OTF/ClashDisplay-SemiBold.otf') format('opentype');
+  font-style: normal;
+}
+
+    body {
+      background-color: #f9f9f9;
+      color: #111;
+    }
+
+    header {
+      position: absolute;
+      width: 100%;
+      padding: 1.5rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+      font-family: 'ClashDisplaySemiBold';
+
+      
+    }
+
+    header h1 {
+      color: white;
+      font-family: 'ClashDisplaySemiBold';
+      font-weight: 600;
+      font-size: xxx-large;
+    }
+
+   /* NAVIGATION */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  font-family: 'ClashDisplay';
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+nav .active {
+  opacity: 1;
+  font-family: 'ClashDisplaySemiBold';
+  font-size: 1.05rem;
+}
+
+.divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(255,255,255,0.2);
+}
+
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      font-family: 'ClashDisplay';
+      
+    }
+
+    .hero img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      
+    }
+
+    .glass {
+
+      padding: 2rem 3rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: white;
+      
+    }
+
+    .glass h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.5));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-family: 'ClashDisplay';
+    }
+
+    .glass p {
+      background: linear-gradient(90deg, rgba(255,255,255,0.8), rgba(255,255,255,0.4));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    
+      
+    }
+
+    /* FEATURED SECTION */
+    .featured {
+      padding: 4rem 5%;
+      text-align: center;
+      font-family: 'ClashDisplay';
+    }
+
+
+    .featured h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+      font-family: 'ClashDisplay', sans-serif;
+      
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      
+    }
+
+    .featured-card {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+      
+    }
+
+    .featured-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    /* ACTIVE STATE (when visible) */
+    .show {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+      
+    }
+
+    .contact {
+      padding: 3rem 5%;
+      text-align: center;
+      background: #111;
+      color: white;
+      font-family: 'ClashDisplay';
+      
+    }
+
+    footer {
+      padding: 1.5rem;
+      text-align: center;
+      color: #777;
+      font-size: 0.9rem;
+      font-family: 'ClashDisplay';
+    }
+    
+    
+
+  
+
+    
+  </style>
+<style>
+/* ===== PHONE ONLY (screens 768px and narrower) ===== */
+@media (max-width: 768px) {
+  header { flex-direction: column; align-items: center; gap: .5rem; padding: 1rem 5%; text-align: center; }
+  header h1 { font-size: 1.6rem; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+  nav a { display: inline-block; padding: 11px 4px; margin-left: 0; }
+
+  .hero { height: 100svh; padding: 0 5%; }
+  .glass { padding: 1.5rem 1.25rem; max-width: 100%; }
+  .glass h2 { font-size: 1.9rem; }
+  .featured { padding: 2.5rem 5%; }
+  .featured h2 { font-size: 1.5rem; }
+  .contact { padding: 2.5rem 5%; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Keros ~ Designs</h1>
+  
+    <nav>
+      <a class="active" href="html">Home</a>
+  
+      <div class="divider"></div>
+  
+      <a href="projects.html">Renders</a>
+      <a href="works.html">Works</a>
+  
+      <div class="divider"></div>
+  
+      <a href="contact_page.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <!-- INSERT YOUR BACKGROUND IMAGE BELOW -->
+    <img src="images/123/8.jpg" alt="Background Image">
+    
+
+    <div class="glass">
+      <h2>Aspiring Engineer</h2>
+      <p>Making Greater Than Great.</p>
+    </div>
+  </section>
+
+  <!-- FEATURED WORK SECTION -->
+  <section id="featured" class="featured">
+    <h2 class="fade-in">Your Designs Speak Precision and Intent</h2>
+
+    <div class="featured-grid">
+
+      <div class="featured-card fade-in">
+        <!-- INSERT IMAGE 1 BELOW -->
+        <img src="images/Screenshot 2026-02-17 at 12.16.20 PM.png" alt="Project 1">
+      </div>
+
+      <div class="featured-card fade-in">
+        <!-- INSERT IMAGE 2 BELOW -->
+        <img src="images/Screenshot 2025-12-09 at 9.08.08 AM.png" alt="Project 2">
+      </div>
+
+      <div class="featured-card fade-in">
+        <!-- INSERT IMAGE 3 BELOW -->
+        <img src="images/First_design_of_the_year_v1_2026-Jan-10_02-24-01AM-000_CustomizedView301784036_png.png" alt="Project 3">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: kirolosabdelmalak50@gmail.com</p>
+    <p>Instagram: @Kirolos543</p>
+    <p>LinkedIn: www.linkedin.com/in/kirolos-abdelmalak</p>
+  </section>
+
+  <footer>
+    <p>© 2027 Kirolos</p>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.fade-in').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>

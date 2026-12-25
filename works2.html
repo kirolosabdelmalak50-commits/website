@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Title</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ============================= */
+/* ACCENT COLOR */
+/* ============================= */
+:root {
+  --accent: #a1997d;
+}
+
+/* ============================= */
+/* BACKGROUND LAYER SYSTEM */
+/* ============================= */
+
+/* BLURRED BACKGROUND IMAGE */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background: url("images/roof mount/IMG_1276.jpeg") center/cover no-repeat;
+
+  filter: blur(10px);
+  transform: scale(1.1);
+
+  z-index: 0;
+}
+
+/* DARK OVERLAY */
+
+
+body {
+  color: white;
+  min-height: 100vh;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+header {
+  position: absolute;
+  width: 100%;
+  padding: 1.5rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+header h1 {
+  color: white;
+  font-size: xx-large;
+}
+
+/* NAVIGATION */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  opacity: 0.7;
+  transition: 0.3s ease;
+  font-family: 'ClashDisplay';
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+nav .active {
+  opacity: 1;
+  font-family: 'ClashDisplaySemiBold';
+  font-size: 1.05rem;
+}
+
+.divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.glass {
+  padding: 2rem 3rem;
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.glass h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.glass p {
+  opacity: 0.7;
+}
+
+/* ============================= */
+/* SLOGAN */
+/* ============================= */
+.slogan {
+  text-align: center;
+  padding: 4rem 10%;
+}
+
+.slogan h2 {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+/* ============================= */
+/* GALLERY */
+/* ============================= */
+.gallery {
+  padding: 2rem 8%;
+  display: grid;
+  gap: 25px;
+}
+
+.image-block {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.image-block.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.image-block img {
+  width: 100%;
+  border-radius: 18px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================= */
+/* DESCRIPTION */
+/* ============================= */
+.description {
+  margin: 4rem auto;
+  max-width: 900px;
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.06);
+  border-radius: 16px;
+}
+
+.description h3 {
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.description p {
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* ============================= */
+/* TAGS */
+/* ============================= */
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.tag {
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  font-size: 0.8rem;
+}
+</style>
+<style>
+/* ===== PHONE ONLY (screens 768px and narrower) ===== */
+@media (max-width: 768px) {
+  header { flex-direction: column; align-items: center; gap: .5rem; padding: 1rem 5%; text-align: center; }
+  header h1 { font-size: 1.6rem; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+  nav a { display: inline-block; padding: 11px 4px; margin-left: 0; }
+
+  .hero { height: 100svh; padding: 0 5%; }
+  .glass { padding: 1.5rem 1.25rem; max-width: 100%; }
+  .glass h1 { font-size: 1.9rem; }
+  .slogan { padding: 2.5rem 6%; }
+  .slogan h2 { font-size: 1.5rem; }
+  .gallery { padding: 1rem 4%; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+  .image-block img { border-radius: 12px; }
+  .description { margin: 2rem 0; padding: 1.25rem; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <h1>Keros ~ Designs</h1>
+
+  <nav>
+    <a href="html">Home</a>
+
+    <div class="divider"></div>
+
+    <a href="projects.html">Renders</a>
+    <a class="active" href="works.html">Works</a>
+
+    <div class="divider"></div>
+
+    <a href="contact_page.html">About</a>
+  </nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="glass">
+    <h1>ROOF REDESIGN</h1>
+    <p>3D printed technology / Rendered</p>
+  </div>
+</section>
+
+<!-- SLOGAN -->
+<section class="slogan">
+  <h2>Precision Meets Simplicity</h2>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1508.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1506.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1505.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1503.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1276.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1270.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/roof mount/IMG_1267.jpeg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/design one/table project/6.jpg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/design one/table project/Untitled_2026-May-27_03-32-53PM-000_CustomizedView13272369296_jpg.jpg">
+  </div>
+
+  <div class="image-block">
+    <img src="images/design one/table project/2.png">
+  </div>
+
+  <div class="image-block">
+    <img src="images/design one/table project/4.jpg">
+  </div>
+<!--
+  <div class="image-block">
+    <img src="images/design one/Screenshot 2026-04-12 at 11.47.54 PM.png">
+  </div>
+
+</section>
+
+-->
+
+<!-- DESCRIPTION -->
+<section class="description">
+  <h3>About the Design</h3>
+
+  <p>
+    What began as a means to reverse engineer a component for my car's roof, became an oppertunity to challenge how much material I can remove and how much strength I can retain.
+    After several weeks of development and several protoypes, I finalized my design. It now sits under stress of a spring in my cars trunk all season long without damage.
+  </p>
+
+  <div class="tags">
+    <div class="tag">CAD</div>
+    <div class="tag">Fusion 360</div>
+    <div class="tag">Mechanical</div>
+  </div>
+</section>
+
+<script>
+const elements = document.querySelectorAll('.image-block');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

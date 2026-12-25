@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'ClashDisplay';
+    }
+
+    /* FONTS */
+    @font-face {
+      font-family: 'ClashDisplay';
+      src: url('ClashDisplay_Complete/Fonts/OTF/ClashDisplay-Regular.otf') format('opentype');
+      font-weight: 400;
+    }
+
+    @font-face {
+      font-family: 'ClashDisplaySemiBold';
+      src: url('ClashDisplay_Complete/Fonts/OTF/ClashDisplay-SemiBold.otf') format('opentype');
+      font-weight: 600;
+    }
+
+    /* BODY */
+    body {
+      color: white;
+      min-height: 100vh;
+
+      background:
+        url("images/5E7D6B20-4A21-4782-AA82-E5DE1438D9D5_1_105_c.jpeg")
+        center/cover no-repeat fixed;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+
+      background: rgba(0,0,0,0.65);
+      backdrop-filter: blur(10px);
+
+      z-index: -1;
+    }
+
+    /* HEADER */
+    header {
+      position: absolute;
+      width: 100%;
+
+      padding: 1.5rem 5%;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      z-index: 10;
+    }
+
+    header h1 {
+      color: rgb(74, 53, 53);
+      font-size: 1.8rem;
+      font-family: 'ClashDisplaySemiBold';
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      opacity: 0.7;
+      transition: 0.3s ease;
+      font-family: 'ClashDisplay';
+    }
+
+    nav a:hover {
+      opacity: 1;
+    }
+
+    nav .active {
+      opacity: 1;
+      font-family: 'ClashDisplaySemiBold';
+      font-size: 1.05rem;
+    }
+
+    .divider {
+      width: 1px;
+      height: 22px;
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+
+      margin: auto;
+
+      padding:
+        9rem
+        5%
+        5rem
+        5%;
+
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    /* GLASS CARD */
+    .glass {
+      background: rgb(231, 6, 6,);
+
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+
+      
+
+      border-radius: 24px;
+
+      padding: 2rem;
+    }
+
+    /* IMAGE */
+    .img-frame {
+  width: 100%;
+  
+  border-radius: 70px;
+  overflow: hidden;
+  position: relative;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+
+  
+}
+
+    /* TEXT */
+    .glass h1 {
+      font-size: 2.4rem;
+      margin-bottom: 1rem;
+
+      font-family: 'ClashDisplaySemiBold';
+    }
+
+    .glass h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+
+      font-family: 'ClashDisplaySemiBold';
+    }
+
+    .glass p {
+      line-height: 1.7;
+      opacity: 0.82;
+      margin-bottom: 1rem;
+    }
+
+    /* CONTACT INFO */
+    .contact-info p {
+      margin-bottom: 0.6rem;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      nav {
+        flex-wrap: wrap;
+      }
+
+      .container {
+        padding-top: 11rem;
+      }
+
+      .glass h1 {
+        font-size: 2rem;
+      }
+
+    }
+
+  </style>
+<style>
+/* ===== PHONE ONLY (screens 768px and narrower) ===== */
+@media (max-width: 768px) {
+  header { flex-direction: column; align-items: center; gap: .5rem; padding: 1rem 5%; text-align: center; }
+  header h1 { font-size: 1.6rem; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+  nav a { display: inline-block; padding: 11px 4px; margin-left: 0; }
+
+  /* phones ignore "fixed" backgrounds, so pin the photo on its own layer */
+  html { background: #111; }
+  body { background: none; }
+  body::after { content: ""; position: fixed; inset: 0; z-index: -2; background: url("images/5E7D6B20-4A21-4782-AA82-E5DE1438D9D5_1_105_c.jpeg") center/cover no-repeat; }
+
+  .container { padding: 10rem 4% 3rem; gap: 1.25rem; }
+  .glass { padding: 1.25rem; overflow-wrap: anywhere; }
+  .glass .glass { padding: 0; }
+  .img-frame { border-radius: 32px; }
+  .glass h1 { font-size: 1.8rem; }
+}
+</style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <h1>Keros ~ Designs</h1>
+
+    <nav>
+      <a href="html">Home</a>
+
+      <div class="divider"></div>
+
+      <a href="projects.html">Renders</a>
+      <a href="works.html">Works</a>
+
+      <div class="divider"></div>
+
+      <a class="active" href="contact_page.html">Contact</a>
+    </nav>
+
+  </header>
+
+  <!-- MAIN -->
+  <div class="container">
+
+    <!-- IMAGE -->
+    <div class="glass">
+
+   <!-- IMAGE -->
+<div class="glass">
+  <div class="img-frame">
+    <img class="profile-img" src="images/IMG_5500.JPG" alt="Profile Image">
+  </div>
+</div>
+
+    </div>
+
+    <!-- ABOUT -->
+    <div class="glass">
+
+      <h1>Me.</h1>
+
+      <p>
+        My name is Kirolos Abdelmalak. Im currently in highschool. These are just some designs ive made over the past
+        couple of years. 
+      </p>
+
+      <p>
+        My work is a physical representation of thousands of design decisions,
+        revisions, and ideas brought together into one final form.
+      </p>
+
+      <p>
+        I am by no means a professional, atleast not yet. Godwilling as I work on my engineering degree, my designs
+        wont only get better but they will
+        become more practical.
+      </p>
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="glass contact-info">
+
+      <h3>Contact</h3>
+
+      <p>Email: kirolosabdelmalak50@gmail.com</p>
+      <p>Instagram: @Kirolos543</p>
+      <p>LinkedIn: www.linkedin.com/in/kirolos-abdelmalak
+
+</p>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
